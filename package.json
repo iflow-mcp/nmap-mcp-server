@@ -1,9 +1,12 @@
 {
-  "name": "mcp-nmap-server",
+  "name": "@iflow-mcp/nmap-mcp-server",
   "version": "1.0.1",
   "description": "MCP server for performing network scanning using NMAP",
   "main": "dist/index.js",
   "type": "module",
+  "bin": {
+    "nmap-mcp-server": "dist/index.js"
+  },
   "scripts": {
     "build": "tsc",
     "prepare": "npm run build"
